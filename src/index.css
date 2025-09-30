@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  @apply bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+}
+
+/* Smooth transitions for theme and hovers */
+* {
+  @apply transition-all duration-300;
+}
+
+/* Container utility */
+.container-responsive {
+  @apply max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Full-bleed section utility - stretches to viewport edges while centered */
+.full-bleed {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  width: 100vw;
+  @apply px-4 sm:px-6 lg:px-8;
+}
